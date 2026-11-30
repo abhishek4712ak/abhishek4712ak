@@ -1,246 +1,219 @@
 <div align="center">
 
-<!-- Hero Banner -->
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=330&color=0:0B1023,20:1E1B4B,45:4C1D95,70:7C3AED,100:06B6D4&text=AK&fontSize=80&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast%20%E2%80%A2%20Open%20Source&descAlignY=62&descSize=18"
-/>
-  
-  <h1>👋 Hi, I'm Abhishek Kumar Kushwaha</h1>
-  <h3>🚀 B.Tech CSE Student | Full Stack Developer | Building the Future</h3>
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=27&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=780&lines=Full+Stack+Developer;MERN+%26+Django+Enthusiast;Crafting+Scalable+Web+Apps;Turning+Ideas+into+Reality;Always+Learning+Something+New" alt="Typing SVG"/>
-  
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=abhishek4712ak&style=for-the-badge&color=7C3AED&label=Profile%20Views"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0B1023,25:1E1B4B,50:4C1D95,75:7C3AED,100:06B6D4&text=Abhishek%20Kumar%20Kushwaha&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20•%20AI%20Enthusiast%20•%20Open%20Source&descAlignY=60&descSize=18" alt="Header banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;MERN+%26+Django+Enthusiast;Crafting+Scalable+Web+Apps;Turning+Ideas+into+Reality;Always+Learning+Something+New" alt="Typing animation"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=abhishek4712ak&style=flat-square&color=7C3AED&label=Profile+Views" alt="Profile views"/>
+<img src="https://img.shields.io/badge/B.Tech-CSE-7C3AED?style=flat-square" alt="B.Tech CSE"/>
+<img src="https://img.shields.io/badge/Status-Building-06B6D4?style=flat-square" alt="Status"/>
+
 </div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 👨‍💻 About Me
+- 🎓 B.Tech CSE student at SRMS Bareilly
+- 💻 Full Stack Developer (MERN + Django)
+- 🧠 Exploring System Design, AI Integration, Cloud & DevOps
+- 🏗️ Building real-world projects with clean, scalable architecture
+- ⚡ Problem solver · Quick learner · Team player
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 Currently Learning
+- ⚛️ Advanced React & Next.js 15
+- 🧩 System Design & Scalable Architecture
+- 🤖 AI/ML Integration
+- ☁️ AWS, Docker & Kubernetes
+- 🤝 Open Source Contributions
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🌟 About Me
+## 🌐 Let's Connect
 
 <div align="center">
-  <img align="right" width="380" src="https://media.giphy.com/media/v1.Y2JsaWRlX2FwaV9pY29ucwYxMTA4NTAwMg/3o7TKsQ8v3zXzqZ8zq/giphy.gif" alt="coding"/>
+
+<a href="https://linkedin.com/in/abhishek4712ak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/tech.ak70"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://x.com/abhishek4712ak"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://youtube.com/@engineer_AK-f9f"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="mailto:abhishek4712ak1@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+
 </div>
-
-- 👨‍🎓 **B.Tech CSE** Student at SRMS Bareilly
-- 💻 Passionate **Full Stack Developer** (MERN + Django)
-- 🌱 Currently mastering **System Design**, **AI Integration**, **Cloud** & **DevOps**
-- 🚀 Love building real-world projects with clean, scalable architecture
-- ⚡ Problem Solver | Quick Learner | Team Player
-
-<br clear="right"/>
 
 ---
 
-### 🌐 Let's Connect
+## 🛠️ Tech Stack
 
 <div align="center">
-  <a href="https://linkedin.com/in/abhishek4712ak">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://instagram.com/tech.ak70">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://x.com/abhishek4712ak">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://youtube.com/@engineer_AK-f9f">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  <a href="mailto:abhishek4712ak1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript,php" alt="Languages"/>
+
+<br/><br/>
+
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,vite,redux" alt="Frontend"/>
+
+<br/><br/>
+
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,firebase" alt="Backend"/>
+
+<br/><br/>
+
+**Database**
+<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis" alt="Database"/>
+
+<br/><br/>
+
+**Tools & Others**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netlify,figma,vscode,postman,aws" alt="Tools"/>
+
 </div>
-
----
-
-### 🛠️ Tech Stack
-
-**Languages**  
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript,php" />
-
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,vite,redux" />
-
-**Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,firebase" />
-
-**Database**  
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis" />
-
-**Tools & Others**  
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netlify,figma,vscode,postman,aws" />
 
 ---
 
 ## 🚀 Featured Projects
 
-I enjoy building practical applications that solve real-world problems. Here are some of my featured projects.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 💰 Expense Tracker
+Personal finance manager with budgets, an interactive dashboard, and exportable reports.
 
-### 💰 1. Expense Tracker – Personal Finance Management
+**Highlights:** secure auth · add/edit/filter expenses · daily-to-yearly budgets · budget alerts · PDF & Excel reports
 
-A full-stack expense management web application designed to help users track spending, manage budgets, and understand their financial activities through an interactive dashboard.
+`Node.js` `Express 5` `MongoDB` `Mongoose` `EJS` `JWT` `PDFKit` `ExcelJS`
 
-**✨ Key Features**
-- 🔐 Secure user registration and login.
-- 💸 Add, edit, delete and manage expenses.
-- 🔎 Search and filter expenses by category and date.
-- 🎯 Daily, weekly, monthly and yearly budget management.
-- 📊 Dashboard with spending and budget summaries.
-- 🔔 Budget threshold notifications.
-- 📄 Generate downloadable PDF expense reports.
-- 📊 Export financial reports to Excel.
-- 👤 User profile and password management.
+<br/>
 
-**🛠️ Tech Stack**
+<a href="https://github.com/abhishek4712ak/expenses-tracker-site"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<a href="https://expenses-tracker-site.onrender.com"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square&logo=googlechrome&logoColor=white" alt="Live"/></a>
 
-`Node.js` `Express.js 5` `MongoDB` `Mongoose` `EJS` `JavaScript` `JWT` `bcryptjs` `PDFKit` `ExcelJS`
+</td>
+<td width="50%" valign="top">
 
-<p>
-  <a href="https://github.com/abhishek4712ak/expenses-tracker-site">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Expense Tracker source code"/>
-  </a>
-  <a href="https://expenses-tracker-site.onrender.com">
-    <img src="https://img.shields.io/badge/OPEN%20LIVE%20APP-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Expense Tracker live application"/>
-  </a>
-</p>
+### 💬 Real-Time Chat App
+Modern messaging app with secure login, instant delivery, and cloud image sharing.
 
----
+**Highlights:** Socket.IO messaging · JWT auth · Cloudinary uploads · responsive UI
 
-### 💬 2. Real-Time Chat Application
+`MongoDB` `Express` `React` `Node.js` `Socket.IO` `Cloudinary`
 
-A modern full-stack messaging application that enables users to communicate instantly with secure authentication, real-time messaging and cloud-based image uploads.
+<br/>
 
-**✨ Key Features**
-- Secure authentication and authorization.
-- Real-time messaging using Socket.IO.
-- Image upload and sharing with Cloudinary.
-- Modern and responsive user interface.
-- Online communication experience.
+<a href="https://github.com/abhishek4712ak/Codec_full-stack-chat-application"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<img src="https://img.shields.io/badge/Live-Coming_Soon-F59E0B?style=flat-square" alt="Live coming soon"/>
 
-**🛠️ Tech Stack**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-`MongoDB` `Express.js` `React.js` `Node.js` `Socket.IO` `Cloudinary` `JWT`
+### 🎨 Personal Portfolio
+Dynamic full-stack portfolio with project showcases, skills, and an admin dashboard.
 
-<p>
-  <a href="https://github.com/abhishek4712ak/Codec_full-stack-chat-application">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Chat Application"/>
-  </a>
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-COMING%20SOON-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo coming soon"/>
-</p>
+**Highlights:** responsive layout · dynamic content · admin panel
 
----
+`MongoDB` `Express` `React` `Node.js` `Bootstrap` `JWT`
 
-### 🎨 3. Full Stack Personal Portfolio
+<br/>
 
-A dynamic personal portfolio website developed to showcase professional information, technical skills, projects and achievements through a modern web interface.
+<a href="https://github.com/abhishek4712ak/Codec-full-stack-personal-portfolio"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<img src="https://img.shields.io/badge/Live-Coming_Soon-F59E0B?style=flat-square" alt="Live coming soon"/>
 
-**✨ Key Features**
-- Responsive portfolio interface.
-- Dynamic project and skills presentation.
-- Personal information and education sections.
-- Full-stack application architecture.
-- Admin dashboard and content management.
+</td>
+<td width="50%" valign="top">
 
-**🛠️ Tech Stack**
+### 🛍️ E-Commerce Platform
+Full-stack shopping app with product browsing, cart management, and payments.
 
-`MongoDB` `Express.js` `React.js` `Node.js` `Bootstrap` `JWT`
+**Highlights:** product & order management · cart · Razorpay checkout
 
-<p>
-  <a href="https://github.com/abhishek4712ak/Codec-full-stack-personal-portfolio">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio"/>
-  </a>
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-COMING%20SOON-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo coming soon"/>
-</p>
+`MongoDB` `Express` `React` `Node.js` `Redux` `Razorpay`
 
----
+<br/>
 
-### 🛍️ 4. E-Commerce Platform
+<a href="https://github.com/abhishek4712ak/Codec_E-Commerce-Platform"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<img src="https://img.shields.io/badge/Live-Coming_Soon-F59E0B?style=flat-square" alt="Live coming soon"/>
 
-A full-stack online shopping application designed to provide users with a convenient shopping experience through a modern web interface.
-
-**✨ Key Features**
-- Online product browsing.
-- Shopping cart management.
-- User authentication.
-- Product and order management.
-- Payment integration.
-
-**🛠️ Tech Stack**
-
-`MongoDB` `Express.js` `React.js` `Node.js` `Redux` `Razorpay`
-
-<p>
-  <a href="https://github.com/abhishek4712ak/Codec_E-Commerce-Platform">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View E-Commerce Platform"/>
-  </a>
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-COMING%20SOON-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo coming soon"/>
-</p>
-
----
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-### 💡 More projects coming soon!
+<a href="https://github.com/abhishek4712ak?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects"/></a>
 
-Explore my GitHub repositories for more experiments, applications and open-source work.
-
-<a href="https://github.com/abhishek4712ak?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore all GitHub projects"/>
-</a>
-
-</div>
----
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=abhishek4712ak&theme=neon&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=abhishek4712ak&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=abhishek4712ak&theme=neon&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
----
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=abhishek4712ak&theme=neon&no-frame=false&no-bg=false&margin-w=4)
-
----
-
-### 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek4712ak&theme=radical&hide_border=true&area=true&color=22D3EE" alt="Contribution Graph"/>
 </div>
 
 ---
 
-### 🐍 Contribution Snake
+## 📊 GitHub Stats
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://github-readme-stats.shion.dev/api?username=abhishek4712ak&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats" width="100%"/>
+</td>
+<td align="center" width="50%">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=abhishek4712ak&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top languages" width="100%"/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<img src="https://streak-stats.demolab.com/?user=abhishek4712ak&theme=tokyonight&hide_border=true" alt="Streak stats" width="100%"/>
+</td>
+</tr>
+</table>
+
+<img src="https://github-profile-trophy.vercel.app/?username=abhishek4712ak&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" alt="GitHub trophies"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek4712ak&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution graph" width="100%"/>
+</div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishek4712ak/abhishek4712ak/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhishek4712ak/abhishek4712ak/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/abhishek4712ak/abhishek4712ak/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishek4712ak/abhishek4712ak/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhishek4712ak/abhishek4712ak/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/abhishek4712ak/abhishek4712ak/output/github-snake.svg" alt="Contribution snake" width="100%"/>
   </picture>
 </div>
 
 ---
 
-### 🌱 Currently Learning
-
-- **Advanced React & Next.js 15**
-- **System Design & Scalable Architecture**
-- **AI/ML Integration**
-- **Cloud (AWS) & Docker / Kubernetes**
-- **Open Source Contributions**
-
----
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1120,20:1E293B,40:312E81,60:6D28D9,80:8B5CF6,100:06B6D4&text=✨%20THANKS%20FOR%20VISITING!%20✨&fontColor=ffffff&fontSize=36&animation=fadeIn&fontAlignY=38&desc=Let's%20Build%20Something%20Amazing%20Together%20🚀&descAlignY=62&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1120,30:312E81,60:6D28D9,100:06B6D4&text=Thanks%20for%20visiting!&fontColor=ffffff&fontSize=34&fontAlignY=40&animation=fadeIn&desc=Let's%20build%20something%20amazing%20together&descAlignY=62&descSize=16" alt="Footer banner"/>
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=3000&color=A855F7&center=true&vCenter=true&width=700&lines=Open+Source+Enthusiast;AI+%7C+Web+Developer;Always+Learning+New+Things;Happy+Coding+%F0%9F%92%9C"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&pause=3000&color=A855F7&center=true&vCenter=true&width=700&lines=Open+Source+Enthusiast;AI+%7C+Web+Developer;Always+Learning+New+Things;Happy+Coding+%F0%9F%92%9C" alt="Footer typing"/>
 
 </div>
-
