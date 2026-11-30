@@ -74,47 +74,125 @@
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <h3>💰 ExpenseTracker Pro</h3>
-      <p>Full-featured expense management system with budgeting, analytics, PDF & Excel reports.</p>
-      <p><strong>Django • Tailwind • ReportLab • openpyxl</strong></p>
-      <a href="https://github.com/abhishek4712ak/Expense_Tracker">
-        <img src="https://img.shields.io/badge/View%20Project-22C55E?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>💬 Real Time Chat Application</h3>
-      <p>Real-time chat app with secure auth, image upload & modern UI.</p>
-      <p><strong>MERN • Socket.io • Cloudinary</strong></p>
-      <a href="https://github.com/abhishek4712ak/Codec_full-stack-chat-application">
-        <img src="https://img.shields.io/badge/View%20Project-22C55E?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🎨 Modern Portfolio</h3>
-      <p>Dynamic full-stack personal portfolio with smooth animations.</p>
-      <p><strong>MERN • Responsive • Framer Motion</strong></p>
-      <a href="https://github.com/abhishek4712ak/Codec-full-stack-personal-portfolio">
-        <img src="https://img.shields.io/badge/View%20Project-22C55E?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>🛍️ E-Commerce Platform</h3>
-      <p>Full-featured shopping platform with auth, cart & payment integration.</p>
-      <p><strong>MERN • Redux • Razorpay</strong></p>
-      <a href="https://github.com/abhishek4712ak/Codec_E-Commerce-Platform">
-        <img src="https://img.shields.io/badge/View%20Project-22C55E?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-</table>
+I enjoy building practical applications that solve real-world problems. Here are some of my featured projects.
 
+---
+
+### 💰 1. Expense Tracker – Personal Finance Management
+
+A full-stack expense management web application designed to help users track spending, manage budgets, and understand their financial activities through an interactive dashboard.
+
+**✨ Key Features**
+- 🔐 Secure user registration and login.
+- 💸 Add, edit, delete and manage expenses.
+- 🔎 Search and filter expenses by category and date.
+- 🎯 Daily, weekly, monthly and yearly budget management.
+- 📊 Dashboard with spending and budget summaries.
+- 🔔 Budget threshold notifications.
+- 📄 Generate downloadable PDF expense reports.
+- 📊 Export financial reports to Excel.
+- 👤 User profile and password management.
+
+**🛠️ Tech Stack**
+
+`Node.js` `Express.js 5` `MongoDB` `Mongoose` `EJS` `JavaScript` `JWT` `bcryptjs` `PDFKit` `ExcelJS`
+
+<p>
+  <a href="https://github.com/abhishek4712ak/expenses-tracker-site">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Expense Tracker source code"/>
+  </a>
+  <a href="https://expenses-tracker-site.onrender.com">
+    <img src="https://img.shields.io/badge/OPEN%20LIVE%20APP-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Expense Tracker live application"/>
+  </a>
+</p>
+
+---
+
+### 💬 2. Real-Time Chat Application
+
+A modern full-stack messaging application that enables users to communicate instantly with secure authentication, real-time messaging and cloud-based image uploads.
+
+**✨ Key Features**
+- Secure authentication and authorization.
+- Real-time messaging using Socket.IO.
+- Image upload and sharing with Cloudinary.
+- Modern and responsive user interface.
+- Online communication experience.
+
+**🛠️ Tech Stack**
+
+`MongoDB` `Express.js` `React.js` `Node.js` `Socket.IO` `Cloudinary` `JWT`
+
+<p>
+  <a href="https://github.com/abhishek4712ak/Codec_full-stack-chat-application">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Chat Application"/>
+  </a>
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-COMING%20SOON-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo coming soon"/>
+</p>
+
+---
+
+### 🎨 3. Full Stack Personal Portfolio
+
+A dynamic personal portfolio website developed to showcase professional information, technical skills, projects and achievements through a modern web interface.
+
+**✨ Key Features**
+- Responsive portfolio interface.
+- Dynamic project and skills presentation.
+- Personal information and education sections.
+- Full-stack application architecture.
+- Admin dashboard and content management.
+
+**🛠️ Tech Stack**
+
+`MongoDB` `Express.js` `React.js` `Node.js` `Bootstrap` `JWT`
+
+<p>
+  <a href="https://github.com/abhishek4712ak/Codec-full-stack-personal-portfolio">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio"/>
+  </a>
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-COMING%20SOON-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo coming soon"/>
+</p>
+
+---
+
+### 🛍️ 4. E-Commerce Platform
+
+A full-stack online shopping application designed to provide users with a convenient shopping experience through a modern web interface.
+
+**✨ Key Features**
+- Online product browsing.
+- Shopping cart management.
+- User authentication.
+- Product and order management.
+- Payment integration.
+
+**🛠️ Tech Stack**
+
+`MongoDB` `Express.js` `React.js` `Node.js` `Redux` `Razorpay`
+
+<p>
+  <a href="https://github.com/abhishek4712ak/Codec_E-Commerce-Platform">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View E-Commerce Platform"/>
+  </a>
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-COMING%20SOON-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo coming soon"/>
+</p>
+
+---
+
+<div align="center">
+
+### 💡 More projects coming soon!
+
+Explore my GitHub repositories for more experiments, applications and open-source work.
+
+<a href="https://github.com/abhishek4712ak?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore all GitHub projects"/>
+</a>
+
+</div>
 ---
 
 # 📊 GitHub Stats:
